@@ -1,0 +1,5 @@
+{
+  "name": "Healthy Meal Visualizer & Nutrition Tracker",
+  "description": "An application that generates healthy recipes, nutrition information, and a realistic food photo based on user-provided ingredients and dietary goals.",
+  "requestFramePermissions": []
+}
